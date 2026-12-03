@@ -1,0 +1,122 @@
+<!-- HTML comment -->
+
+<!DOCTYPE html>
+<html lang="en-US">
+	<head>
+		<meta charset="UTF-8"/>
+		<title>
+			Bridget Joy Haina's Portfolio
+		</title>
+		
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+		
+		<link href="style.css" type="text/css" rel="stylesheet" />
+		
+	</head>
+	
+<!-- comment -->	
+	<body>
+	
+<!-- HEADER CODE BELOW -------------------->
+
+		<header>
+			<div class="overlay">
+			<h1 class="center"><a href="index.html">Bridget Haina</a></h1>
+			<h2>tagline here</h2>
+			<nav class="center">
+				<ul>
+					<li><a href="portfolio.html">portfolio</a></li>
+					<li><a href="about.html">about</a></li>
+					<li><a href="services.html">services</a></li>
+				</ul>
+			</nav>
+			</div>
+		</header>
+		
+		<!-- ADD in HTML code to render the design you have created in Photoshop -->
+
+		<h4>portfolio</h4>
+		
+		<!-- Slideshow container -->
+<div class="slideshow-container">
+
+  <!-- Full-width images with number and caption text -->
+  <div class="mySlides fade">
+    <div class="numbertext">1 / 3</div>
+    <img src="BridgetStreeter_Essay2HR.jpg" style="width:100%" alt="text for accessibility purposes" />
+    <div class="text">Caption Text</div>
+  </div>
+
+  <div class="mySlides fade">
+    <div class="numbertext">2 / 3</div>
+    <img src="G20crowd.jpg" style="width:100%">
+    <div class="text">Caption Two</div>
+  </div>
+
+  <div class="mySlides fade">
+    <div class="numbertext">3 / 3</div>
+    <img src="img3.jpg" style="width:100%">
+    <div class="text">Caption Three</div>
+  </div>
+
+  <!-- Next and previous buttons -->
+  <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+  <a class="next" onclick="plusSlides(1)">&#10095;</a>
+</div>
+<br>
+
+<!-- The dots/circles -->
+<div style="text-align:center">
+  <span class="dot" onclick="currentSlide(1)"></span>
+  <span class="dot" onclick="currentSlide(2)"></span>
+  <span class="dot" onclick="currentSlide(3)"></span>
+</div>
+
+<!-- FOOTER CODE BELOW -------------------->
+
+		<footer>
+			<h2 class="footerType">
+				contact me
+			</h2>
+			<h3>email address</h3>
+			<form>
+				<label>Name:<input type="text" name="Name"/></label>
+				<label>E-mail:<input type="text" name="Email"/></label>
+				<input type="submit" value="submit" />
+			</form>
+		</footer>
+	
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+</script>
+	
+	</body>
+</html>
